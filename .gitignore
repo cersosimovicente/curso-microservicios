@@ -1,0 +1,5 @@
+# innorar archivos del IDE
+.idea/
+.vscode
+# Carpeta de salida de compilación
+/target/
